@@ -1,0 +1,15 @@
+CSGO-OJE2L-jt6xb-pTiAn-v2nXT-Xh5BO - 1 прицел
+CSGO-ZjzUZ-bRx8A-KVjeG-BOCyZ-kSLoD - 2 прицел
+
+viewmodel_fov 68
+viewmodel_offset_x 2.5
+viewmodel_offset_y 0
+viewmodel_offset_z -1.5
+viewmodel_presetpos 3   
+
+1 приссет
+
+viewmodel_offset_x -2; viewmodel_offset_y -2; viewmodel_offset_z -2; viewmodel_fov 54 
+2 приссет
+
+cl_showfps
